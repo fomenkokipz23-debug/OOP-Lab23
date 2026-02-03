@@ -1,0 +1,14 @@
+D:\OOP Lab23\Lab23\bin\Debug\net10.0\lab23.exe
+D:\OOP Lab23\Lab23\bin\Debug\net10.0\lab23.deps.json
+D:\OOP Lab23\Lab23\bin\Debug\net10.0\lab23.runtimeconfig.json
+D:\OOP Lab23\Lab23\bin\Debug\net10.0\lab23.dll
+D:\OOP Lab23\Lab23\bin\Debug\net10.0\lab23.pdb
+D:\OOP Lab23\Lab23\obj\Debug\net10.0\lab23.GeneratedMSBuildEditorConfig.editorconfig
+D:\OOP Lab23\Lab23\obj\Debug\net10.0\lab23.AssemblyInfoInputs.cache
+D:\OOP Lab23\Lab23\obj\Debug\net10.0\lab23.AssemblyInfo.cs
+D:\OOP Lab23\Lab23\obj\Debug\net10.0\lab23.csproj.CoreCompileInputs.cache
+D:\OOP Lab23\Lab23\obj\Debug\net10.0\lab23.dll
+D:\OOP Lab23\Lab23\obj\Debug\net10.0\refint\lab23.dll
+D:\OOP Lab23\Lab23\obj\Debug\net10.0\lab23.pdb
+D:\OOP Lab23\Lab23\obj\Debug\net10.0\lab23.genruntimeconfig.cache
+D:\OOP Lab23\Lab23\obj\Debug\net10.0\ref\lab23.dll
